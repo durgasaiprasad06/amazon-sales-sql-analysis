@@ -87,9 +87,9 @@ The SQL queries in this project answer several business questions:
 
 
 
--- =================================
--- Amazon Sales Data Analysis
--- =================================
+-- ==============
+Amazon Sales Data Analysis
+-- ==============
 
 -- 1. Database Setup
 -- 2. Table Creation
