@@ -33,6 +33,7 @@ The dataset contains Amazon order information including:
 
 ## Project Structure
 
+```text
 amazon-sales-sql-project
 │
 ├── dataset
@@ -42,6 +43,7 @@ amazon-sales-sql-project
 │   └── queries.sql
 │
 └── README.md
+```
 
 ## Database Setup
 
